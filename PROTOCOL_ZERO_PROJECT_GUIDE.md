@@ -126,7 +126,7 @@ The files are **headers included into one translation unit**, so this is organiz
 
 ## 6. Decisions and plan changes so far
 
-- **Black-box only.** The original plan to decompile the Sega games was dropped; mechanics are learned from timing recorded gameplay. No ripped assets.
+- **Black-box only.** The original plan to decompile the source games was dropped; mechanics are learned from timing recorded gameplay. No ripped assets.
 - **Standalone prototype** on SDL3 instead of merging into Ostie Engine, because that engine's code wasn't available here. Merge is still open (section 11).
 - **Software renderer first, GPU later,** with automatic fallback, so the game always starts.
 - **Procedural art** instead of waiting for models. Design stays easy to replace later.
@@ -184,7 +184,7 @@ The blueprint's cut line: if scope bites, ship with two heroes and two routes pe
 ## 12. Legal and naming
 
 - "**Protocol Zero**" is already used by other games, so treat it as a codename and do a trademark search before announcing.
-- Heroes are original, but the structure is inspired by Marvel-style teams. Keep running the "silent clip" test (could someone name a Marvel character from the silhouette?), keep public materials free of Marvel/Sega names, and get an IP lawyer's review before any public demo or sale.
+- Heroes are original, but the structure is inspired by classic comic-book hero teams. Keep running the "silent clip" test (could someone name an existing comic character from the silhouette?), keep public materials free of outside publisher and game names, and get an IP lawyer's review before any public demo or sale.
 - Do not use any code or assets from the source games. Learning mechanics by observation is fine; copying expression is not.
 
 ## 13. Resuming this work

@@ -1,0 +1,40 @@
+# Mission 4: Flooded Line.  Ruin learns your habits (melee, ranged, aerial, evasion): vary your play.
+arena 14 60
+box -14 0 36 -4 1.1 37
+box 4 0 36 14 1.1 37
+box -4 0 12 4 1.1 13
+box -14 0 -6 -5 1.1 -5
+box 5 0 -6 14 1.1 -5
+box -9 0 24 -6 4 27 4a5260
+box 6 0 -22 9 4 -19 4a5260
+box -3 0 -45 3 4 -41 4a5260
+
+step
+goal Advance down the tunnel
+radio VECTOR: Transit line, flooded and dark. Archon's drones nest here.
+start 0 50
+spawn striker -6 40
+spawn striker 6 32
+spawn drone 0 28
+reach 0 0 8
+
+step
+goal Clear the maintenance crew
+radio SOLARI: Shields up front. Get behind them.
+start 0 8
+spawn shield -6 -4
+spawn shield 6 -4
+spawn striker 0 -10
+spawn drone 0 -8
+clear
+
+step
+goal Survive Ruin
+radio RUIN: You fight the same way every time. Let me show you where it ends.
+start 0 -12
+spawn ruin 0 -34
+clear
+
+end
+goal MISSION COMPLETE
+radio BASTION: He learned us in minutes. Next time we vary it.

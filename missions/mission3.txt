@@ -1,0 +1,48 @@
+# Mission 3: Blackout, across a long city street.  arena hx hz = half-size of the playfield.
+# chase S = a blackout front advances (S>0 northward) and hurts anyone behind it
+arena 24 90
+box -24 0 30 -8 1.1 31
+box 8 0 30 24 1.1 31
+box -6 0 8 6 1.1 9
+box -24 0 -12 -6 1.1 -11
+box 6 0 -12 24 1.1 -11
+box -24 0 -32 -4 1.1 -31
+box -8 3 -2 -4 7 2 4a3d66
+box 4 3 -22 8 7 -18 4a3d66
+box -3 0 -50 3 3 -46 4a3d66
+
+step
+goal Outrun the blackout front
+radio VECTOR: Grid's down! Archon is dropping its fabricators on the skyline. Move!
+start 0 40
+chase 2
+spawn striker -8 22
+spawn striker 8 16
+spawn striker 0 12
+reach 0 0 6
+
+step
+goal Cut through the ambush
+radio BASTION: The front is right behind us. Do not stop.
+chase 2
+spawn shield 0 -6
+spawn drone -9 -4
+spawn drone 9 -4
+spawn striker -12 -14
+spawn striker 12 -16
+reach 0 0 -30
+
+step
+goal Double back to the rooftop exit
+radio CRAG: Whole city's coming apart. Keep climbing!
+chase -2.2
+spawn striker 10 -40
+spawn striker -10 -12
+spawn drone 0 8
+spawn drone 12 24
+spawn shield 0 30
+reach 0 0 42
+
+end
+goal MISSION COMPLETE
+radio SOLARI: Vector. Who did you build that core for?  VECTOR: ...Not here. Not now.

@@ -1,0 +1,65 @@
+# Edit, save, then press R in game to reload.
+# box x0 y0 z0 x1 y1 z1         solid block
+# gate N x0 y0 z0 x1 y1 z1      blocks every hero (even fliers) until step N (first step is 0)
+# step, then: goal, radio, start x z, spawn kind x z [y], and one of: reach x y z | clear | relays
+# kinds: drone shield striker relay colossus.  end = mission complete
+box -20 0 11 20 1.1 12
+box -20 0 6 -2.5 6 7
+box 2.5 0 6 20 6 7
+box -20 0 -7 -2.5 6 -6
+box 2.5 0 -7 20 6 -6
+box -7 0 -2 -4 1.1 0
+box 4 0 1 7 1.1 3
+box -12 0 -15 -9 2 -12
+box 9 0 -15 12 2 -12
+gate 1 -2.5 0 6 2.5 6 7
+gate 2 -2.5 0 -7 2.5 6 -6
+
+step
+goal Reach the gate
+radio VECTOR: Syndicate yard ahead. Get over the barrier and reach the gate.
+start 0 16
+reach 0 0 9
+
+step
+goal Defeat the guards
+radio SOLARI: Guards incoming. Hit them, and counter on the white flash.
+start 0 8
+spawn striker -10 0
+spawn striker 10 -2
+spawn striker 0 -3
+clear
+
+step
+goal Destroy the 3 relays
+radio VECTOR: Three relays are feeding their drones. Take them out.
+start 0 -3
+spawn relay -10.5 -13.5 2
+spawn relay 10.5 -13.5 2
+spawn relay 0 -18
+spawn drone -5 -16
+spawn drone 6 -10
+relays
+
+step
+goal Survive the ambush
+radio CRAG: Those drones moved as ONE. Somebody else is flying them.
+start 0 -9
+spawn shield 0 -17
+spawn striker -14 -10
+spawn striker 14 -10
+spawn drone -8 -18
+spawn drone 8 -18
+clear
+
+step
+goal Reach extraction
+radio BASTION: Yard's clear. Falling back to extraction.
+start 0 -9
+spawn drone -12 0
+spawn drone 12 0
+reach 0 0 16
+
+end
+goal MISSION COMPLETE
+radio VECTOR: ...I know that flight pattern. We'll talk later.

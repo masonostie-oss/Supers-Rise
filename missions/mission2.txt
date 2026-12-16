@@ -1,0 +1,57 @@
+# Mission 2: Stolen Fire.  hold x y z = stay within 5 m for 15 seconds
+box -20 0 -5 -3 6 -4
+box 3 0 -5 20 6 -4
+box -11 0 4 -8 1.1 7
+box 8 0 4 11 1.1 7
+box -5 0 -20 -3 4 -17 c4622a
+box 3 0 -20 5 4 -17 c4622a
+box -3 3 -20 3 5 -18 ffb040
+gate 2 -3 0 -5 3 6 -4
+
+step
+goal Reach the foundry gate
+radio VECTOR: Drone signal ends here. Somebody is building more.
+start 0 16
+reach 0 0 3
+
+step
+goal Break the foundry guard
+radio BASTION: Shields up front. Get behind them.
+start 0 3
+spawn shield -5 0
+spawn shield 5 0
+spawn striker 0 -2
+spawn drone 0 2
+clear
+
+step
+goal Destroy the 3 cooling cores
+radio SOLARI: That glow is my order's fire. Stolen.
+start 0 0
+spawn relay -12 -10
+spawn relay 12 -10
+spawn relay 0 -15
+spawn drone -8 -12
+spawn drone 8 -12
+relays
+
+step
+goal Bring down the foundry colossus
+radio CRAG: Big one's waking up. Stun it, then hit hard.
+start 0 -7
+spawn colossus 0 -13
+clear
+
+step
+goal Hold the core and vent the fire
+radio SOLARI: Keep me covered. I can call it home.
+start 0 -9
+spawn striker -15 -14
+spawn striker 15 -14
+spawn drone -12 -18
+spawn drone 12 -18
+hold 0 0 -14
+
+end
+goal MISSION COMPLETE
+radio SOLARI: This was one forge. The fire runs to many more.
