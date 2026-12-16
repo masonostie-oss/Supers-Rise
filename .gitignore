@@ -1,0 +1,8 @@
+# built programs go in GitHub Releases, not the repo
+*.exe
+# files the game creates next to the exe
+save.txt
+tuning.ini
+software.txt
+# test output
+*.bmp
